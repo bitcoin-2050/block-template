@@ -1,0 +1,3 @@
+# Test data
+
+`version_bits.json` holds values written in `src/test/versionbits_tests.cpp` of [Bitcoin Core](https://github.com/bitcoin/bitcoin), at commit `f0de87f` (version 32.1), under the MIT license, whose text is in the `NOTICE` file at the root (SHA-256 `d081681d00391402dc4b261f43395528e3efad434d1c1f70479499f3f67a9931`): five chains whose blocks signal a soft fork or not. Each step says up to which height blocks are added, their time in intervals of ten minutes, the seconds to take off it, their version, the state for the next block and the height it starts at, then both for a fork that waits for block 15,000.
