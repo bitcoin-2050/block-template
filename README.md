@@ -1,5 +1,7 @@
 # bitcoin2050-block-template
 
+[![tests](https://github.com/bitcoin-2050/block-template/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/bitcoin-2050/block-template/actions/workflows/tests.yml) [![crates.io](https://img.shields.io/crates/v/bitcoin2050-block-template)](https://crates.io/crates/bitcoin2050-block-template) [![docs.rs](https://img.shields.io/docsrs/bitcoin2050-block-template)](https://docs.rs/bitcoin2050-block-template) [![license](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue)](https://github.com/bitcoin-2050/block-template/blob/main/LICENSE)
+
 ![bitcoin2050-block-template takes the transactions that wait, chooses those that pay the most, builds a block and checks it before a miner works on it.](https://bitcoin2050.org/pictures/block-template/cover.svg)
 
 Which block should you mine next? This crate chooses the transactions that pay the most, builds the block around them, and checks it as nodes will, so that a miner does not work for nothing on a block that they would refuse.
